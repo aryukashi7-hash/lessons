@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вкладені Блоки та Центрування</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f0f2f5;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .outer-block {
+            width: 80%;
+            margin: 20px auto;
+            padding: 30px;
+            border: 5px solid #3498db;
+            background-color: #ecf0f1;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .inner-block {
+            width: 75%;
+            height: 150px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 3px dashed #e74c3c;
+            background-color: #fde8e8;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .deep-block {
+            width: 50%;
+            height: 80px;
+            margin: 0 auto;
+            border: 2px solid #27ae60;
+            background-color: #e8f8f5;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #27ae60;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .separator {
+            height: 1px;
+            background-color: #bdc3c7;
+            margin: 50px 0;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Можливості Вкладення Блоків</h1>
+
+    <div class="outer-block">
+        <h2>Приклад 1: Батьківський блок</h2>
+        <p>Я - зовнішній блок. У мене синя рамка та світло-сірий фон.</p>
+        
+        <div class="inner-block">
+            <p>Я - вкладений блок (Рівень 2). У мене червона пунктирна рамка та рожевий фон. Мій текст розташовано **точно по центру** за допомогою CSS Flexbox.</p>
+        </div>
+        
+    </div>
+    
+    <div class="separator"></div>
+
+    <div class="outer-block" style="border-color: #9b59b6; background-color: #f5eef9;">
+        <h2>Приклад 2: Глибока Структура</h2>
+        <p>Це зовнішній блок, стилізований іншим кольором (фіолетовим). Вкладення дозволяє створювати складні макети.</p>
+
+        <div class="inner-block" style="border-color: #34495e; background-color: #ebedef;">
+            <p>Це проміжний блок (Рівень 2).</p>
+
+            <div class="deep-block">
+                Це найглибший блок (Рівень 3)
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+</html>
